@@ -25,19 +25,19 @@
       "secrets": [
         {
           "name": "DATABASE_URL",
-          "valueFrom": "arn:aws:secretsmanager:us-east-1:559050236729:secret:the-swagger/pg-database-url-XXXXXX"
+          "valueFrom": "arn:aws:secretsmanager:us-east-1:559050236729:secret:the-swagger/arn:aws:secretsmanager:ap-southeast-2:755998388142:secret:the-swagger/database-url-CaM6ie"
         },
         {
           "name": "JWT_SECRET",
-          "valueFrom": "arn:aws:secretsmanager:us-east-1:559050236729:secret:the-swagger/jwt-secret-XXXXXX"
+          "valueFrom": "arn:aws:secretsmanager:us-east-1:559050236729:secret:the-swagger/arn:aws:secretsmanager:ap-southeast-2:755998388142:secret:the-swagger/jwt-secret-VUdD4u"
         },
         {
           "name": "COOKIE_SECRET",
-          "valueFrom": "arn:aws:secretsmanager:us-east-1:559050236729:secret:the-swagger/cookie-secret-XXXXXX"
+          "valueFrom": "arn:aws:secretsmanager:us-east-1:559050236729:secret:the-swagger/arn:aws:secretsmanager:ap-southeast-2:755998388142:secret:the-swagger/cookie-secret-ilhyUu"
         },
         {
           "name": "CORS_ORIGIN",
-          "valueFrom": "arn:aws:secretsmanager:us-east-1:559050236729:secret:the-swagger/cors-origin-XXXXXX"
+          "valueFrom": "arn:aws:secretsmanager:us-east-1:559050236729:secret:the-swagger/arn:aws:secretsmanager:ap-southeast-2:755998388142:secret:the-swagger/cors-origin-2EBNRf"
         }
       ],
       "logConfiguration": {
