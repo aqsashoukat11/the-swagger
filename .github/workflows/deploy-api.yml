@@ -27,9 +27,5 @@ jobs:
       - name: Build and push
         run: |
           REGISTRY=$AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com
-          docker build -f Dockerfile.api -t $REGISTRY/$ECR_REPOSITORY:latest -t $REGISTRY/$ECR_REPOSITORY:${{ github.sha }} .
-          docker push --all-tags $REGISTRY/$ECR_REPOSITORY
-        run: |
-          echo "Image: ${{ steps.build-image.outputs.image }}"
-          echo "Cluster: ${{ env.ECS_CLUSTER }}"
-          echo "Service: ${{ env.ECS_SERVICE }}"
+          docker build -f Dockerfile.api -t $REGISTRY/$ECR_REPOSITORY:latest .
+          docker push $REGISTRY/$ECR_REPOSITORY:latest
